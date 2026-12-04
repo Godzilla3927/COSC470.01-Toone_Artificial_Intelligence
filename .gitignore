@@ -1,0 +1,5 @@
+# datasets downloaded by the lab notebooks (e.g. CelebA for Lab 7)
+data/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
